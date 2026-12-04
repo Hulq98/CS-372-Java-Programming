@@ -1,7 +1,7 @@
 package edu.uj.cs372.Week7.Tests;
 
-import edu.uj.cs372.Week6.persistence.CSVRequest;
-import edu.uj.cs372.Week6.model.RequestData;
+import edu.uj.cs372.Week7.persistence.CSVRequest;
+import edu.uj.cs372.Week7.model.RequestData;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;

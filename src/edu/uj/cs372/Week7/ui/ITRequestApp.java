@@ -3,10 +3,10 @@ package edu.uj.cs372.Week7.ui;
 
 // GitHub repo: https://github.com/Hulq98/CS-372-Java-Programming
 
-import edu.uj.cs372.Week6.model.ITRequest;
-import edu.uj.cs372.Week6.model.RequestData;
-import edu.uj.cs372.Week6.service.ITManager;
-import edu.uj.cs372.Week6.persistence.CSVRequest;
+import edu.uj.cs372.Week7.model.ITRequest;
+import edu.uj.cs372.Week7.model.RequestData;
+import edu.uj.cs372.Week7.service.ITManager;
+import edu.uj.cs372.Week7.persistence.CSVRequest;
 
 import javafx.application.Application;
 import javafx.event.ActionEvent;

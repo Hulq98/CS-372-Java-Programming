@@ -1,7 +1,7 @@
 
 package edu.uj.cs372.Week7.persistence;
 
-import edu.uj.cs372.Week6.model.RequestData;
+import edu.uj.cs372.Week7.model.RequestData;
 import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.*;
