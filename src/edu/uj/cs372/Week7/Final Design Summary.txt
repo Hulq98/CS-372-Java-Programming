@@ -1,0 +1,23 @@
+My final project is an ITRequest Manager that helps IT organize and manage employee requests.
+The application allows users to create requests, view existing requests, mark them closed and save and load request information throughout different sessions. 
+My application is split into four packages: Model, Service, Persistence, and UI.
+Models stores the ITRequest and RequestData which are requests and their information that they hold.
+Service holds the ITManager class which manages the collection of requests and adding and closing them.
+Persistence contains the CSVRequest class that handles saving loading validating the CSV files used to store. 
+UI stores the ITRequestApp class which holds the JavaFX class which gives the user interface and connects interactions the user does with the other classes.
+
+Course objectives:
+
+CO1- My app demonstrates this through private variables in ITRequest, composition through RequestData having an ITRequest object and Polymorphism through overriding start(), toString() and updateItem().
+CO2- I use hashmaps like <Integer> and <ITRequest> to manage the requests and lists like <RequestData> to store request information
+CO3- I use setOnAction() when buttons are used and refreshList() to update the GUI when requests are closed or added.
+CO4- The CSVRequest class uses BufferedWriter and Reader to save abd load information from requests in the CSV. 
+CO5- I use try-catch blocks to handle file errors and isValidRequest() to make sure CSV data is correct and communicates errors to the user. 
+CO6- I separated the responsibility of each class into model, service, persistence, and UI.
+CO7- I used JUnit testing in CSVRequestTest to test saving, loading, empty data, invalid data, and special characters. 
+CO8- The ITRequestApp class connects all of the packages into one functioning app that has been built through the class. 
+
+The app is limited to only CSV storage and some basic request management and information. 
+If I had more time, I would like to add filtering and priority of the request. I would also consider implementing a database like SQL to support larger data storage. 
+
+Github: https://github.com/Hulq98/CS-372-Java-Programming
